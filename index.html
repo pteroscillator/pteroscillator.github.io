@@ -25,7 +25,7 @@
             justify-content: center;
             min-height: 100vh;
             min-height: 100dvh;
-            padding: calc(20px + env(safe-area-inset-top, 0px)) calc(20px + env(safe-area-inset-right, 0px)) calc(20px + env(safe-area-inset-bottom, 0px)) calc(20px + env(safe-area-inset-left, 0px));
+            padding: calc(64px + env(safe-area-inset-top, 0px)) calc(20px + env(safe-area-inset-right, 0px)) calc(40px + env(safe-area-inset-bottom, 0px)) calc(20px + env(safe-area-inset-left, 0px));
             overflow-x: hidden;
         }
 
@@ -40,7 +40,7 @@
 
         .container {
             width: 100%;
-            max-width: 500px;
+            max-width: 960px;
             position: relative;
             z-index: 1;
         }
@@ -59,15 +59,13 @@
             letter-spacing: 2px;
             text-transform: uppercase;
             text-align: center;
-            margin-bottom: 80px;
-            opacity: 0.6;
+            margin-bottom: 64px;
         }
 
-        .links {
-            display: flex;
-            flex-direction: column;
-            gap: 30px;
-            margin-bottom: 100px;
+        .apps {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
         }
 
         a {
@@ -80,22 +78,49 @@
             outline-offset: 2px;
         }
 
-        .app-btn {
+        .app {
             display: block;
-            border: 1px solid rgba(255, 255, 255, 0.7);
-            padding: 12px 40px;
-            font-size: 14px;
-            letter-spacing: 2px;
-            text-align: center;
+            border: 1px solid #333;
             background: rgba(0, 0, 0, 0.8);
         }
 
-        .app-btn:hover {
-            border-color: rgba(255, 255, 255, 1);
-            background: rgba(38, 38, 38, 0.9);
+        .app:hover {
+            border-color: #999;
+            background: rgba(26, 26, 26, 0.9);
+        }
+
+        .app img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .app h2 {
+            margin: 20px 20px 8px;
+            font-size: 14px;
+            font-weight: normal;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .app p {
+            margin: 0 20px 24px;
+            font-size: 14px;
+            line-height: 1.5;
+            text-wrap: pretty;
+            color: #999;
         }
 
         @media (max-width: 768px) {
+            .apps {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            h1 {
+                margin-bottom: 40px;
+            }
+
             .mobile-hidden {
                 display: none;
             }
@@ -127,16 +152,48 @@
         <img class="logo" src="pteroscillator-logo.svg" width="96" height="96" alt="pteroscillator logo">
         <h1>pteroscillator's contraptions</h1>
 
-        <div class="links">
-            <a class="app-btn" href="https://pteroscillator.github.io/chicxulub/">CHICXULUB IMPACT</a>
-            <a class="app-btn" href="https://pteroscillator.github.io/piano-mechanism/">PIANO MECHANISM</a>
-            <a class="app-btn" href="https://pteroscillator.github.io/natural-harmonics/">NATURAL HARMONICS</a>
-            <a class="app-btn" href="https://pteroscillator.github.io/global-noise/">GLOBAL NOISE</a>
-            <a class="app-btn" href="https://pteroscillator.github.io/squares/">SQUARES</a>
-            <a class="app-btn" href="https://pteroscillator.github.io/space-blocks/">SPACE BLOCKS</a>
-            <a class="app-btn mobile-hidden" href="https://pteroscillator.github.io/bouncer/">BOUNCER</a>
-            <a class="app-btn mobile-hidden" href="https://pteroscillator.github.io/orbits/">ORBITS</a>
-        </div>
+        <main class="apps">
+            <a class="app" href="https://pteroscillator.github.io/chicxulub/">
+                <img src="img/chicxulub.webp" width="960" height="600" alt="">
+                <h2>Chicxulub Impact</h2>
+                <p>The asteroid impact of 66 million years ago, seen from the ground and from space. A scientific reconstruction, still in progress.</p>
+            </a>
+            <a class="app" href="https://pteroscillator.github.io/piano-mechanism/">
+                <img src="img/piano-mechanism.webp" width="960" height="600" alt="">
+                <h2>Piano Mechanism</h2>
+                <p>One key of a grand and of an upright piano in 3D, with everything it moves on its way to the strings.</p>
+            </a>
+            <a class="app" href="https://pteroscillator.github.io/natural-harmonics/">
+                <img src="img/natural-harmonics.webp" width="960" height="600" alt="" loading="lazy">
+                <h2>Natural Harmonics</h2>
+                <p>A tone and its first 15 natural harmonics, each on its own fader.</p>
+            </a>
+            <a class="app" href="https://pteroscillator.github.io/global-noise/">
+                <img src="img/global-noise.webp" width="960" height="600" alt="" loading="lazy">
+                <h2>Global Noise</h2>
+                <p>Five decks of drones, pulses, noise and arpeggios to layer into a slowly changing soundscape.</p>
+            </a>
+            <a class="app" href="https://pteroscillator.github.io/squares/">
+                <img src="img/squares.webp" width="960" height="600" alt="" loading="lazy">
+                <h2>Squares</h2>
+                <p>A ball crosses a grid and every square plays a tone. Move over the grid to play it yourself.</p>
+            </a>
+            <a class="app" href="https://pteroscillator.github.io/space-blocks/">
+                <img src="img/space-blocks.webp" width="960" height="600" alt="" loading="lazy">
+                <h2>Space Blocks</h2>
+                <p>An arcade game: steer a small ship up through falling blocks, with its own generated music.</p>
+            </a>
+            <a class="app mobile-hidden" href="https://pteroscillator.github.io/bouncer/">
+                <img src="img/bouncer.webp" width="960" height="600" alt="" loading="lazy">
+                <h2>Bouncer</h2>
+                <p>Balls in a box: every hit on the floor, the walls or another ball makes a sound.</p>
+            </a>
+            <a class="app mobile-hidden" href="https://pteroscillator.github.io/orbits/">
+                <img src="img/orbits.webp" width="960" height="600" alt="" loading="lazy">
+                <h2>Orbits</h2>
+                <p>Two stars, two planets and three moons circling each other in 3D, with sliders for every size, speed and orbit.</p>
+            </a>
+        </main>
 
         <div class="footer">
             <a href="https://github.com/pteroscillator" target="_blank" rel="noopener">GITHUB</a>

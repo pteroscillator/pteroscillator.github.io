@@ -1,6 +1,6 @@
 # pteroscillator
 
-The home page of https://pteroscillator.github.io/: the pteroscillator logo and one link to every app, over a moving Perlin noise background.
+The home page of https://pteroscillator.github.io/: the pteroscillator logo and one card per app (a picture, the name and a short description), over a moving Perlin noise background. The pictures are in `img/`.
 
 | App | Live | Source |
 |---|---|---|

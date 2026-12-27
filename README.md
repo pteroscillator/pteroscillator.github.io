@@ -4,6 +4,8 @@ The home page of https://pteroscillator.github.io/: the pteroscillator logo and 
 
 | App | Live | Source |
 |---|---|---|
+| Chicxulub Impact | https://pteroscillator.github.io/chicxulub/ | https://github.com/pteroscillator/chicxulub |
+| Piano Mechanism | https://pteroscillator.github.io/piano-mechanism/ | https://github.com/pteroscillator/piano-mechanism |
 | Natural Harmonics | https://pteroscillator.github.io/natural-harmonics/ | https://github.com/pteroscillator/natural-harmonics |
 | Global Noise | https://pteroscillator.github.io/global-noise/ | https://github.com/pteroscillator/global-noise |
 | Squares | https://pteroscillator.github.io/squares/ | https://github.com/pteroscillator/squares |
